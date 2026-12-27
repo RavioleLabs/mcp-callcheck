@@ -1,0 +1,21 @@
+[
+  {
+    "name": "draw_circle",
+    "arguments": {}
+  },
+  {
+    "name": "export_svg",
+    "arguments": {}
+  },
+  {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+      "name": "draw_circle",
+      "arguments": {
+        "diameter": 96
+      }
+    }
+  }
+]
